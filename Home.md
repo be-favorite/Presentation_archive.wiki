@@ -1,1 +1,1 @@
-Welcome to the Presentation_archive wiki!
+발표 간 나온 Q&A를 정리합니다.
